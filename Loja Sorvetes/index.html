@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sorvetes&Cia - Delícias Geladas</title>
+
+  <!-- BOOTSTRAP -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ESTILO FOFO ROSA E PASTEL -->
+  <style>
+    body {
+      background: #ffeef7;
+      font-family: 'Comic Sans MS', cursive;
+      color: #6b4f63;
+    }
+
+    .navbar {
+      background-color: #ffb6d9 !important;
+    }
+
+    .navbar-brand {
+      color: white !important;
+      font-weight: bold;
+      font-size: 26px;
+    }
+
+    h2 {
+      color: #ff8fb8;
+      font-weight: bold;
+    }
+
+    .card {
+      border: none;
+      border-radius: 18px;
+      background-color: white;
+      box-shadow: 0 4px 12px rgba(255, 144, 188, 0.4);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .btn-rosa {
+      background-color: #ffb6d9;
+      color: white;
+      font-weight: bold;
+      border-radius: 15px;
+      border: none;
+    }
+
+    .btn-rosa:hover {
+      background-color: #ff8fb8;
+      color: white;
+    }
+
+    .search-bar input {
+      border-radius: 20px;
+      border: 1px solid #ffb6d9;
+      padding: 8px 15px;
+      width: 250px;
+    }
+
+    .search-bar button {
+      background-color: #ff8fb8;
+      border: none;
+      color: white;
+      border-radius: 20px;
+      padding: 8px 15px;
+      font-weight: bold;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Smooth Scroll -->
+<style>
+  html {
+    scroll-behavior: smooth;
+  }
+</style>
+
+<!-- NAVBAR SORVETES&CIA -->
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #ffb6d9;">
+  <div class="container-fluid">
+
+    <!-- Logo / Nome -->
+    <a class="navbar-brand" href="#" style="font-weight: bold; font-size: 26px;">
+      🍦 Sorvetes&Cia
+    </a>
+
+    <!-- Botão do menu (mobile) -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Links -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item">
+          <a class="nav-link active" href="#" style="color:white; font-weight:bold;">Início</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" href="#categorias" style="color:white; font-weight:bold;">Categorias</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" href="#produtos" style="color:white; font-weight:bold;">Sabores</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link active" href="#contato" style="color:white; font-weight:bold;">Contato</a>
+
+        </li>
+<li class="nav-item">
+          <a class="nav-link active" href="../Loja Sorvetes/PAGINAS/carrinho.html" style="color:white; font-weight:bold;">carrinho</a>
+          
+         <li class="nav-item">
+  <a class="nav-link active" href="../Loja Sorvetes/PAGINAS/cliente.html" style="color:white; font-weight:bold;">cliente</a>
+</li>
+ 
+
+
+        </li>
+
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ====== SOBRE A EMPRESA ====== -->
+<section id="sobre" style="padding: 50px 0;">
+  <div style="
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: auto;">
+    
+    <!-- IMAGEM GRANDE À ESQUERDA -->
+    <div style="flex: 1; min-width: 300px;">
+      <img src="IMG/oggi20160720.jpg" alt="Imagem da Empresa" style="width: 100%; height: 350px; object-fit: cover; border-radius: 15px;"> 
+
+    </div>
+
+    <!-- TEXTO À DIREITA -->
+    <div style="flex: 1; min-width: 300px;">
+      <h2 style="font-size: 2rem; margin-bottom: 15px;">Sobre a Nossa Empresa</h2>
+      <p style="font-size: 1.1rem; line-height: 1.6;">
+        Nossa empresa nasceu com o propósito de oferecer produtos que unem qualidade, cuidado e originalidade. Desde o início, acreditamos que cada detalhe importa — desde a escolha dos materiais até a experiência final dos nossos clientes. Por isso, trabalhamos com processos rigorosos, fornecedores selecionados e uma equipe dedicada a transformar dedicação e criatividade em resultados reais.
+
+Somos movidos pela paixão em criar produtos que encantam, inspiram e geram boas lembranças. Nossa filosofia se baseia em três pilares: excelência, inovação e respeito pelo cliente. Cada item que produzimos passa por etapas criteriosas de desenvolvimento, garantindo durabilidade, beleza e funcionalidade. Prezamos também pela honestidade e transparência em todas as etapas, mantendo um relacionamento próximo e confiável com quem escolhe a nossa marca.
+
+Além de oferecer qualidade, buscamos proporcionar uma experiência completa: atendimento atencioso, comunicação clara e entrega rápida. Sabemos que nossos clientes merecem o melhor, e é por isso que investimos constantemente em melhorias, tecnologia e aperfeiçoamento da nossa equipe. Nosso objetivo é sempre superar expectativas, oferecendo produtos que não apenas atendam às necessidades, mas surpreendam pela qualidade e cuidado.
+      </p>
+      <p style="font-size: 1.1rem; line-height: 1.6;">
+        Acreditamos que uma empresa só cresce quando faz parte de algo maior. Por isso, valorizamos a sustentabilidade, o consumo consciente e o impacto positivo na comunidade. Trabalhamos diariamente para evoluir, criar novas ideias e construir um futuro onde nossos produtos façam diferença de forma responsável e acessível para todos.
+
+Somos muito mais do que uma marca — somos uma família dedicada a transformar sonhos em realidade. E é uma honra ter você como parte dessa história.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+<!-- ====== LISTAGEM POR CATEGORIA ====== -->
+<section id="categorias" class="text-center mt-5">
+  <h2>Categorias de Sorvetes 🍦💗</h2>
+
+  <div class="d-flex justify-content-center mb-3">
+    <select id="categoriaSelect" class="category-select me-2" onchange="filtrarCategoria()">
+      <option value="todos">Todos os sabores</option>
+      <option value="morango">Sorvete de Morango</option>
+      <option value="baunilha">Sorvete de Baunilha</option>
+      <option value="algodao">Sorvete de Algodão Doce</option>
+    </select>
+  </div>
+
+  <!-- ====== PRODUTOS ====== -->
+  <div class="container mt-4">
+    <div class="row justify-content-center" id="produtos">
+
+      <!-- Produto Morango -->
+      <div class="col-md-4 mb-4 produto" data-categoria="morango">
+        <div class="card text-center p-3">
+          <img src="IMG/morango.webp" alt="Sorvete de Morango" width="380" height="400">
+          <div class="card-body">
+            <h5 class="card-title">Sorvete de Morango</h5>
+            <p class="card-text">Preço: <strong>R$12,90</strong></p>
+            <a href="PAGINAS/pagina1.html"></a>
+            <a href="PAGINAS/pagina1.html" class="btn btn-rosa">Ver detalhes</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Produto Baunilha -->
+      <div class="col-md-4 mb-4 produto" data-categoria="baunilha">
+        <div class="card text-center p-3">
+          <img src="IMG/um-cupcake-com-flores-e-um-copo-com-uma-flor-nele_729592-9428.avif" alt="Sorvete de Baunilha" width="380" height="400">
+          <div class="card-body">
+            <h5 class="card-title">Sorvete de Baunilha</h5>
+            <p class="card-text">Preço: <strong>R$10,90</strong></p>
+            <a href="..//Loja Sorvetes/PAGINAS/pagina2.html"></a>
+            <a href="../Loja Sorvetes/PAGINAS/pagina2.html"class="btn btn-rosa">Ver detalhes</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Produto Algodão Doce -->
+      <div class="col-md-4 mb-4 produto" data-categoria="algodao">
+        <div class="card text-center p-3">
+          <img src="IMG/Unicórnio-2L-2.png" alt="Sorvete de Algodão Doce" width="380" height="400">
+          <div class="card-body">
+            <h5 class="card-title">Sorvete de Algodão Doce</h5>
+            <p class="card-text">Preço: <strong>R$14,90</strong></p>
+            <a href="..//Loja Sorvetes/PAGINAS/pagina3.html"></a>
+            <a href="..//Loja Sorvetes/PAGINAS/pagina3.html" class="btn btn-rosa">Ver detalhes</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<script>
+  function filtrarCategoria() {
+    const categoria = document.getElementById("categoriaSelect").value;
+    const produtos = document.querySelectorAll(".produto");
+
+    produtos.forEach(produto => {
+      const cat = produto.getAttribute("data-categoria");
+
+      if (categoria === "todos" || categoria === cat) {
+        produto.style.display = "block";  // mostra só os produtos daquela categoria
+      } else {
+        produto.style.display = "none";   // oculta os outros
+      }
+    });
+  }
+</script>
+
+  
+
+
+  <!-- CONTATO -->
+  <section id="contato" class="p-5 text-center" style="background-color: #ffb6d9; color:white;">
+    <h2>Contato 💌</h2>
+    <p class="lead">Fale conosco: sorvetesecia@email.com</p>
+
+    <a href="mailto:sorvetesecia@email.com"
+       class="btn btn-light btn-lg"
+       style="color:#ff69a3; font-weight:bold;">
+      Enviar E-mail
+    </a>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="text-center p-3" style="background-color:#ff8fb8; color:white;">
+    © 2025 Sorvetes&Cia — Feito com amor e açúcar rosa  🍦💕
+  </footer>
+
+<script>
+  function buscarProduto() {
+    const termo = document.getElementById("searchInput").value.toLowerCase();
+    const produtos = document.querySelectorAll(".produto");
+
+    produtos.forEach(produto => {
+      const nome = produto.querySelector(".card-title").innerText.toLowerCase();
+      produto.style.display = nome.includes(termo) ? "block" : "none";
+    });
+  }
+</script>
+
+</body>
+</html>

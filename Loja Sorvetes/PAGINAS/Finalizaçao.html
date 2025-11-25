@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sorvete de Morango - 🍓💖</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Estilo Personalizado -->
+  <style>
+    body {
+      background-color: #fde6ef;
+      font-family: 'Times New Roman', Times, serif;
+      color: #333;
+    }
+
+    .container-produto {
+      background-color: #fff;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      padding: 30px;
+      margin-top: 60px;
+    }
+
+    .btn-rosa {
+      background-color: #f8c8dc;
+      color: #fff;
+      border-radius: 10px;
+      font-weight: bold;
+      border: none;
+      transition: 0.2s;
+    }
+
+    .btn-rosa:hover {
+      background-color: #c94f7c;
+      color: #fff;
+      transform: scale(1.05);
+    }
+
+    .detalhes {
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+    .titulo {
+      color: #c94f7c;
+      font-weight: bold;
+    }
+
+    footer {
+      background-color: #f8c8dc;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 60px;
+      border-radius: 10px 10px 0 0;
+    }
+
+    input[type="number"] {
+      width: 70px;
+      border: 1px solid #c94f7c;
+      border-radius: 8px;
+      text-align: center;
+      padding: 5px;
+    }
+
+    .info-extra {
+      background-color: #fde6ef;
+      border-radius: 10px;
+      padding: 15px;
+      font-size: 15px;
+      margin-top: 20px;
+    }
+
+    a.voltar {
+      text-decoration: none;
+      color: #c94f7c;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+    
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finalização do Pedido</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #fde6ef;
+      font-family: 'Times New Roman', Times, serif;
+      color: #333;
+    }
+
+    .container-pedido {
+      background-color: #fff;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      padding: 30px;
+      margin-top: 60px;
+      max-width: 800px;
+    }
+
+    .titulo {
+      color: #c94f7c;
+      font-weight: bold;
+    }
+
+    .btn-rosa {
+      background-color: #f8c8dc;
+      color: #fff;
+      border-radius: 10px;
+      font-weight: bold;
+      border: none;
+      transition: 0.2s;
+    }
+
+    .btn-rosa:hover {
+      background-color: #c94f7c;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: #f8c8dc;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 60px;
+      border-radius: 10px 10px 0 0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container container-pedido">
+
+    <h2 class="text-center titulo mb-4">📦 Finalizar Pedido</h2>
+
+    <form id="formFinalizacao">
+
+      <h5 class="titulo mt-3">📍 Endereço de Entrega</h5>
+
+      <div class="row mt-3">
+        <div class="col-md-8 mb-3">
+          <label class="form-label">Rua *</label>
+          <input type="text" class="form-control" id="rua" required>
+        </div>
+
+        <div class="col-md-4 mb-3">
+          <label class="form-label">Número *</label>
+          <input type="text" class="form-control" id="numero" required>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label class="form-label">Bairro *</label>
+          <input type="text" class="form-control" id="bairro" required>
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label class="form-label">Cidade *</label>
+          <input type="text" class="form-control" id="cidade" required>
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">CEP *</label>
+        <input type="text" class="form-control" id="cep" required>
+      </div>
+
+
+      <h5 class="titulo mt-4">💳 Forma de Pagamento</h5>
+
+      <div class="mt-3">
+        <select class="form-select" id="pagamento" required>
+          <option value="">Selecione...</option>
+          <option value="pix">PIX</option>
+          <option value="cartao">Cartão de Crédito</option>
+          <option value="debito">Cartão de Débito</option>
+          <option value="dinheiro">Dinheiro na Entrega</option>
+        </select>
+      </div>
+
+      <!-- Campos extras quando cartão é selecionado -->
+      <div id="dadosCartao" style="display: none; margin-top: 20px;">
+
+        <h6 class="titulo">Dados do Cartão</h6>
+
+        <div class="mb-3">
+          <label>Número do Cartão *</label>
+          <input type="text" id="numCartao" class="form-control">
+        </div>
+
+        <div class="row">
+          <div class="col-md-6 mb-3">
+            <label>Validade *</label>
+            <input type="text" id="validade" class="form-control">
+          </div>
+
+          <div class="col-md-6 mb-3">
+            <label>CVV *</label>
+            <input type="text" id="cvv" class="form-control">
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-4">
+        <button type="submit" class="btn btn-rosa btn-lg px-4">Enviar Pedido</button>
+      </div>
+
+    </form>
+  </div>
+
+  <footer>
+    © 2025 Loja de Sorvetes - Finalização de Pedido 🍨
+  </footer>
+
+  <script>
+    const pagamento = document.getElementById("pagamento");
+    const dadosCartao = document.getElementById("dadosCartao");
+
+    pagamento.addEventListener("change", function () {
+      if (pagamento.value === "cartao" || pagamento.value === "debito") {
+        dadosCartao.style.display = "block";
+        document.getElementById("numCartao").required = true;
+        document.getElementById("validade").required = true;
+        document.getElementById("cvv").required = true;
+      } else {
+        dadosCartao.style.display = "none";
+        document.getElementById("numCartao").required = false;
+        document.getElementById("validade").required = false;
+        document.getElementById("cvv").required = false;
+      }
+    });
+
+    // Validação geral
+    document.getElementById("formFinalizacao").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      if (!this.checkValidity()) {
+        alert("⚠ Por favor, preencha todos os campos obrigatórios!");
+        return;
+      }
+
+      // Sucesso
+      alert("🎉 Pedido enviado com sucesso!");
+
+      // Redireciona
+      window.location.href = "../PAGINAS/localizacaopedido.html";
+    });
+  </script>
+
+</body>
+</html>
+
+
+
+</body>
